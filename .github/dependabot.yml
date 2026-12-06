@@ -1,0 +1,42 @@
+version: 2
+
+updates:
+  - package-ecosystem: pip
+    directory: /100knocks-preprocess
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Asia/Tokyo
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: gomod
+    directory: /recursion
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Asia/Tokyo
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: docker
+    directory: /100knocks-preprocess/dockerfiles/notebook
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Asia/Tokyo
+
+  - package-ecosystem: docker
+    directory: /100knocks-preprocess/dockerfiles/postgres
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Asia/Tokyo
