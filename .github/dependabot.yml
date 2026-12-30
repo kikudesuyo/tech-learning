@@ -9,9 +9,11 @@ updates:
       timezone: Asia/Tokyo
     open-pull-requests-limit: 5
     ignore:
-      # ノートの解答が両方を import していて、新しい組み合わせは import に失敗するため、更新しない
+      # ノートの解答の結果が変わらないように、機械学習とデータ処理のライブラリは固定する
       - dependency-name: scikit-learn
       - dependency-name: imbalanced-learn
+      - dependency-name: pandas
+      - dependency-name: numpy
     groups:
       minor-and-patch:
         update-types:
