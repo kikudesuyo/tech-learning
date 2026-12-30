@@ -8,6 +8,10 @@ updates:
       day: monday
       timezone: Asia/Tokyo
     open-pull-requests-limit: 5
+    ignore:
+      # ノートの解答が両方を import していて、新しい組み合わせは import に失敗するため、更新しない
+      - dependency-name: scikit-learn
+      - dependency-name: imbalanced-learn
     groups:
       minor-and-patch:
         update-types:
